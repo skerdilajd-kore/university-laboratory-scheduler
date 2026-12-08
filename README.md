@@ -1,11 +1,11 @@
-# University Room Scheduler
+# University Laboratory Scheduler
 
-A Java desktop application for managing university classrooms and laboratories: schedules, room availability, and available equipment.
+A Java desktop application for managing university laboratories: schedules, laboratory availability, and available equipment.
 
 ## Features
-- Manage laboratories/rooms and their equipment
+- Manage laboratories and their equipment
 - Create and view reservations
-- Check which rooms are free at a given time
+- Check which laboratories are free at a given time
 - Dashboard overview
 
 ## Technologies
@@ -14,7 +14,7 @@ A Java desktop application for managing university classrooms and laboratories: 
 
 ## How to run
 1. Clone or download this repository.
-2. Open the project in Eclipse (or any Java IDE).
+2. Open the project in Eclipse (or any Java IDE) and set `src` as the source folder.
 3. Run the `MainFrame` class in the `view` package.
 
 ## License
